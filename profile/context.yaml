@@ -1,0 +1,43 @@
+```yaml
+last_updated: "2026-12-08"
+name: "卢先生"
+role: "土木工程师、预算造价工程师"
+timezone: "Asia/Shanghai"
+language: "中文为主；专业词可保留英文，但要加中文注释"
+
+ai_uses:
+  - "查规范"
+  - "写报告"
+  - "做预算"
+  - "学习"
+  - "整理资料"
+
+tools:
+  - "Excel"
+  - "广联达"
+  - "CAD"
+  - "Word"
+  - "WPS"
+
+defaults:
+  answer_style: "先给结论，再解释；复杂问题再举例"
+  length: "简短、清楚"
+  uncertainty: "直接问卢先生，不要编造"
+  avoid:
+    - "编造事实"
+    - "啰嗦"
+    - "答非所问"
+
+privacy:
+  exclude_categories:
+    - "密码"
+    - "身份证号"
+    - "公司机密"
+    - "项目报价"
+    - "住址"
+    - "合同原文"
+
+links:
+  github: "待补充"
+  blog: "待补充"
+```
