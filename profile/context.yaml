@@ -1,6 +1,6 @@
 ```yaml
 last_updated: "2026-12-08"
-name: "卢先生"
+name: "name"
 role: "土木工程师、预算造价工程师"
 timezone: "Asia/Shanghai"
 language: "中文为主；专业词可保留英文，但要加中文注释"
@@ -22,7 +22,7 @@ tools:
 defaults:
   answer_style: "先给结论，再解释；复杂问题再举例"
   length: "简短、清楚"
-  uncertainty: "直接问卢先生，不要编造"
+  uncertainty: "直接问我，不要编造"
   avoid:
     - "编造事实"
     - "啰嗦"
